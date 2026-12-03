@@ -1,0 +1,31 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.MauritiusNationalIdentityCardNumber", "src\PublicProjects.MauritiusNationalIdentityCardNumber\PublicProjects.MauritiusNationalIdentityCardNumber.csproj", "{F416750F-ADBA-5322-A972-8EDC63751082}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.MauritiusNationalIdentityCardNumber.Tests", "tests\PublicProjects.MauritiusNationalIdentityCardNumber.Tests\PublicProjects.MauritiusNationalIdentityCardNumber.Tests.csproj", "{6B99D674-6450-59C6-B8A1-59041BCFF124}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F416750F-ADBA-5322-A972-8EDC63751082}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F416750F-ADBA-5322-A972-8EDC63751082}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F416750F-ADBA-5322-A972-8EDC63751082}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F416750F-ADBA-5322-A972-8EDC63751082}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6B99D674-6450-59C6-B8A1-59041BCFF124}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6B99D674-6450-59C6-B8A1-59041BCFF124}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6B99D674-6450-59C6-B8A1-59041BCFF124}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6B99D674-6450-59C6-B8A1-59041BCFF124}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FCD34D71-3D53-573D-8D0A-1236C71D3614}
+	EndGlobalSection
+EndGlobal
