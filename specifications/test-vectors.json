@@ -1,0 +1,57 @@
+{
+  "identifier": "mauritius-national-identity-card-number",
+  "crate": "mauritius-national-identity-card-number",
+  "version": "0.1.0",
+  "kinds": {
+    "Characters": "characters that cannot appear in this identifier",
+    "Length": "the wrong number of characters",
+    "Checksum": "the check digit or check letter does not match",
+    "Date": "an embedded date that is not a real calendar date",
+    "Structure": "a structural rule of the scheme is broken"
+  },
+  "vectors": [
+    {
+      "id": "TV-1",
+      "input": "J0101801234565",
+      "expected": "Ok",
+      "compact": "J0101801234565"
+    },
+    {
+      "id": "TV-2",
+      "input": "J0101801234566",
+      "expected": "Checksum",
+      "compact": "J0101801234566"
+    },
+    {
+      "id": "TV-3",
+      "input": "J3201801234565",
+      "expected": "Date",
+      "compact": "J3201801234565"
+    },
+    {
+      "id": "TV-4",
+      "input": "J010180123456",
+      "expected": "Length",
+      "compact": "J010180123456"
+    },
+    {
+      "id": "TV-5",
+      "input": "00101801234565",
+      "expected": "Structure",
+      "compact": "00101801234565"
+    },
+    {
+      "id": "TV-6",
+      "input": "§0101801234565",
+      "expected": "Characters",
+      "compact": "§0101801234565"
+    }
+  ],
+  "compact_vectors": [
+    {
+      "id": "CV-1",
+      "input": "J0101801234565",
+      "compact": "J0101801234565"
+    }
+  ]
+}

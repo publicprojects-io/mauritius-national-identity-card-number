@@ -1,0 +1,28 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "mauritius-national-identity-card-number"
+crate = "mauritius-national-identity-card-number"
+owner_team = "publicprojects-io/mauritius-national-identity-card-number-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+]
+
+[country]
+name = "Maurice / Mauritius"
+name_en = "Mauritius"
+iso = "MU"
+
+[identifier]
+name = "National Identity Card Number"
+name_en = "National Identity Card Number"
+reference_title = "python-stdnum: stdnum.mu.nid"
+reference_url = "https://arthurdejong.org/python-stdnum/doc/2.2/stdnum.mu.nid"
+description = "Fourteen characters: the first letter of the surname at birth, the date of birth as DDMMYY, a six-digit serial and a check character. The check character comes from the alphabet 0-9A-Z: sum each of the first thirteen characters' positions in that alphabet times the weights 14 down to 2, and take the character at (17 - sum) modulo 17."
+where_found = "Printed on the National Identity Card, and given at birth registration."
+format = "Fourteen characters: the first letter of the surname at birth, the date of birth as DDMMYY, a six-digit serial and a check character. The check character comes from the alphabet 0-9A-Z: sum each of the first thirteen characters' positions in that alphabet times the weights 14 down to 2, and take the character at (17 - sum) modulo 17."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "open"
+detail = "no validator yet (tasks.md P43-T3)"
