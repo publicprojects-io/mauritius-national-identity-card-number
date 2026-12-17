@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(mauritius_national_identity_card_number
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the National Identity Card Number of Mauritius"
   HOMEPAGE_URL "https://github.com/publicprojects-io/mauritius-national-identity-card-number/tree/main/implementations/cpp"
   LANGUAGES CXX)

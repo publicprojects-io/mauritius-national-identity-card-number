@@ -1,7 +1,7 @@
 ---
 title: "Specification: National Identity Card Number (Mauritius)"
 identifier: mauritius-national-identity-card-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | National Identity Card Number |
 | Country | Mauritius (Maurice / Mauritius), ISO 3166 code `MU` |
 | Slug | `mauritius-national-identity-card-number` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`mauritius-national-identity-card-number`](https://github.com/publicprojects-io/mauritius-national-identity-card-number/tree/main/implementations/rust) (Rust) |
 

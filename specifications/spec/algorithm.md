@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: National Identity Card Number (Mauritius)"
 identifier: mauritius-national-identity-card-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -201,5 +201,5 @@ function is_month_day(month, day):
 
 ## Source
 
-The reference implementation is section `mauritius-national-identity-card-number` of `generator/defs/mauritius-national-identity-card-number/defs/rust.rs` in the Rust
+The reference implementation is section `mauritius-national-identity-card-number` of `mauritius-national-identity-card-number/defs/rust.rs` in the Rust
 generator, emitted as the crate [`mauritius-national-identity-card-number`](https://github.com/publicprojects-io/mauritius-national-identity-card-number/tree/main/implementations/rust).

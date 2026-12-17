@@ -33,7 +33,7 @@ whether it was issued, and to whom.
 Add the package to your `build.zig.zon` under the name `mauritius_national_identity_card_number`:
 
 ```sh
-zig fetch --save=mauritius_national_identity_card_number https://github.com/publicprojects-io/mauritius-national-identity-card-number/releases/download/implementations/zig/v0.1.0/mauritius-national-identity-card-number-with-zig-0.1.0.tar.gz
+zig fetch --save=mauritius_national_identity_card_number https://github.com/publicprojects-io/mauritius-national-identity-card-number/releases/download/implementations/zig/v0.1.1/mauritius-national-identity-card-number-with-zig-0.1.1.tar.gz
 ```
 
 Then import its module in `build.zig`:

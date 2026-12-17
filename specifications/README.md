@@ -1,7 +1,7 @@
 ---
 title: "mauritius-national-identity-card-number-with-specifications"
 identifier: mauritius-national-identity-card-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
